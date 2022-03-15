@@ -9,4 +9,4 @@ Use it to copy a NATS JetStream Stream cross clusters with optional sampling and
  * [Sampling Messages](Sampling-Messages)
  * [Sampling Advisories](Sampling-Advisories)
 
-## Other Information
+## Other Information
