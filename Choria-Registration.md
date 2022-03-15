@@ -4,7 +4,7 @@ To achieve this we will use [Choria Data Adapters](https://choria.io/docs/adapte
 
 This is typically something you would do along with a [Large Scale Choria Deployment](https://choria.io/docs/concepts/large_scale/) spanning many locations and potentially millions of nodes.
 
-![Deployment](https://raw.githubusercontent.com/choria-io/stream-replicator/main/images/deployment.png)
+![Deployment](https://raw.githubusercontent.com/choria-io/stream-replicator/main/images/choria-fleet.png)
 
 ## Choria Streams Broker
 
