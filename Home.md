@@ -1,3 +1,3 @@
 ## Configuration
 
- * [General Information](https://github.com/choria-io/stream-replicator/wiki/Copying-Streams:--General-Information)
+ * [General Configuration and Deployment](https://github.com/choria-io/stream-replicator/wiki/General-Configuration-and-Deployment)
