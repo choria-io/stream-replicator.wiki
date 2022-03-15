@@ -30,7 +30,7 @@ Together this allows the central archive to have fresh data for any new node or 
 
 ## Configuration
 
-We will start with the configuration from [Copying all messages](Copying-all-messages) and we suggest you read that section first.
+We will start with the configuration from [Copying all messages](Copying-all-Messages) and we suggest you read that section first.
 
 ```yaml
 streams:
