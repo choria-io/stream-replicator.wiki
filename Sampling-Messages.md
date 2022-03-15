@@ -50,17 +50,24 @@ streams:
     target_url: nats://nats.central.example.net:4222
     inspect_field: sender
     inspect_duration: 1h
+    warn_duration: 12m
     size_trigger: 1024
+    advisory:
+       subject: NODE_DATA_ADVISORIES
+       reliable: true
 ```
 
-This configures the Replicator as described above without advisories:
+This configures the Replicator as described above:
 
 |Setting|Description|
 |-------|-----------|
 |`inspect_field`|A JSON key to extract from the payload and key inspection off that. Data without this key will always be copied|
 |`inspect_duration`|The sample frequency and also the longest time we will keep awareness of this node, data will be copied hourly|
+|`warn_duration`|Warn using an advisory when a node was not seen for 12 minutes|
 |`size_trigger`|Should the payload grow or shrink by this many bytes trigger an immediate copy|
 
 The `size_trigger` accomodates the typical scenario where full metadata might be gathered some time after a node starts, we'd send initial minimal metadata and, once gathered, a full set.  The first full set message will be copied even if it comes before an hour has passed.
 
 Pick the `inspect_duration` based on your needs but ensure that it is longer than frequency the nodes will publish data at else all data will be copies.
+
+See [Sampling Advisories](Sampling-Advisories) for details about advisories.
