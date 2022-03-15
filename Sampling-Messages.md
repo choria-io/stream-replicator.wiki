@@ -28,3 +28,39 @@ We optionally want to raise advisories when:
 
 Together this allows the central archive to have fresh data for any new node or node that started gathering metadata after being new and a near real time view of availability of any specific node with enough information to maintain it's local cache of data.
 
+## Configuration
+
+We will start with the configuration from [Copying all messages](Copying-all-messages) and we suggest you read that section first.
+
+```yaml
+streams:
+  - stream: NODE_DATA
+    source_url: nats://nats.us-east.example.net:4222
+    target_url: nats://nats.central.example.net:4222
+```
+
+### Sampling
+
+Lets configure the Replicator to start sampling the above configuration on the `sender` field in the payload:
+
+```yaml
+streams:
+  - stream: NODE_DATA
+    source_url: nats://nats.us-east.example.net:4222
+    target_url: nats://nats.central.example.net:4222
+    inspect_field: sender
+    inspect_duration: 1h
+    size_trigger: 1024
+```
+
+This configures the Replicator as described above without advisories:
+
+|Setting|Description|
+|-------|-----------|
+|`inspect_field`|A JSON key to extract from the payload and key inspection off that. Data without this key will always be copied|
+|`inspect_duration`|The sample frequency and also the longest time we will keep awareness of this node, data will be copied hourly|
+|`size_trigger`|Should the payload grow or shrink by this many bytes trigger an immediate copy|
+
+The `size_trigger` accomodates the typical scenario where full metadata might be gathered some time after a node starts, we'd send initial minimal metadata and, once gathered, a full set.  The first full set message will be copied even if it comes before an hour has passed.
+
+Pick the `inspect_duration` based on your needs but ensure that it is longer than frequency the nodes will publish data at else all data will be copies.
