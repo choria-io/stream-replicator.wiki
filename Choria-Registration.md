@@ -6,6 +6,14 @@ This is typically something you would do along with a [Large Scale Choria Deploy
 
 ![Deployment](https://raw.githubusercontent.com/choria-io/stream-replicator/main/images/choria-fleet.png)
 
+Above diagram demonstrates what we will construct:
+
+ 1. Choria Fleet Nodes publish their metadata every 300 seconds
+ 2. Choria Data Adapters place the data in a stream with per-sender identifying information that is then read by Stream Replicator
+ 3. Sampling is applied and advisories are sent to a local stream about node movements and health
+ 4. Sampled Fleet Node metadata is replicated to central
+ 5. All advisories are replicated to central
+
 ## Choria Streams Broker
 
 First we need to enable Choria Streams - an embedded, managed, version of NATS JetStream.
