@@ -1,3 +1,7 @@
+Below find configuration and deployment information for the Choria Stream Replicator.
+
+Use it to copy a NATS JetStream Stream cross clusters with optional sampling and sender awareness.
+
 ## Configuration
 
  * [General Configuration and Deployment](General-Configuration-and-Deployment)
