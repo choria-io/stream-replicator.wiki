@@ -12,8 +12,8 @@ Above diagram demonstrates what we will construct:
  2. Choria Data Adapters place the data in the `CHORIA_REGISTRATION` stream with per-sender identifying information
  3. Stream Replicator reads all messages in the `CHORIA_REGISTRATION` Stream
  4. Sampling is applied and advisories are sent to the `CHORIA_REGISTRATION_ADVISORIES` stream about node movements and health
- 5. Sampled Fleet Node metadata is replicated to central
- 6. All advisories are replicated to central
+ 5. Sampled Fleet Node metadata is replicated to central into the `CHORIA_REGISTRATION` stream
+ 6. All advisories are replicated to central into the `CHORIA_REGISTRATION_ADVISORIES` stream
 
 ## Choria Streams Broker
 
