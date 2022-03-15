@@ -2,6 +2,10 @@ The Choria project has it's own yum repositories where we post RPMs for this pro
 
 Today only nightly builds are done, once fully released regular builds will be uploaded also.
 
+## Docker
+
+Once released docker containers will be found in [choria/stream-replicator](https://hub.docker.com/r/choria/stream-replicator)
+
 ## Release Repository
 
 Create a yum repository with this configuration in `/etc/yum.repos.d/choria_release.repo`:
