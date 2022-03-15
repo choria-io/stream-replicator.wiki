@@ -10,3 +10,5 @@ Use it to copy a NATS JetStream Stream cross clusters with optional sampling and
  * [Sampling Advisories](Sampling-Advisories)
 
 ## Other Information
+
+ * [Prometheus Metrics](Prometheus)
