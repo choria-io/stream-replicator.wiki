@@ -1,6 +1,8 @@
 We'll show a full end to end walkthrough of building a centralised node metadata store for all your fleet nodes in multiple locations, including advisories about their availability.
 
-While the central store will get data for any single node hourly it will also get advisories letting it know when a node has not been seen for 11 minutes and when a node has not been seen for a hour allowing an up to date node view to be maintained.
+While the central store will get data for any single node hourly it will also get advisories letting it know when a node has not been seen for 11 minutes and when a node has not been seen for a hour allowing an up to date node view to be maintained. The in-datacenter data stores will have data no older than 5 minutes.
+
+Data processing can be done in-datacenter and centrally using any of the 40+ languages NATS supports. One can even add a middle aggregation tier or complex tree like structures.  Data cen be replicated once as here or multiple times to multiple locations and teams with different sampling strategies.
 
 To achieve this we will use [Choria Data Adapters](https://choria.io/docs/adapters/) to place data into Choria Streams and the replicator to move it to a central JetStream Cluster.
 
