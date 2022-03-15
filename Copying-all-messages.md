@@ -43,6 +43,7 @@ One might want to avoid copying the entire stream from Source to Target, especia
 We support the following settings to influence starting point:
 
 |Setting|Description|Example|
+|-------|-----------|-------|
 |`start_sequence`|A specific message sequence to start at in the Source stream|`1024`|
 |`start_time`|A specific start time to start at in the Source stream, has to be RFC3339 format|`2006-01-02T15:04:05Z07:00`|
 |`start_delta`|Calculates a relative start time using this delta, supports `h`, `d`, `w`, `M` and `Y` units|`1w`|
