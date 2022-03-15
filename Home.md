@@ -2,9 +2,11 @@ Below find configuration and deployment information for the Choria Stream Replic
 
 Use it to copy a NATS JetStream Stream cross clusters with optional sampling and sender awareness.
 
-## Configuration
+## Deployment and Configuration Reference
 
  * [General Configuration and Deployment](General-Configuration-and-Deployment)
  * [Copying all messages](Copying-all-Messages)
  * [Sampling Messages](Sampling-Messages)
  * [Sampling Advisories](Sampling-Advisories)
+
+## Other Information
