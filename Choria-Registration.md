@@ -1,5 +1,7 @@
 We'll show a full end to end walkthrough of building a centralised node metadata store for all your fleet nodes in multiple locations, including advisories about their availability.
 
+While the central store will get data for any single node hourly it will also get advisories letting it know when a node has not been seen for 11 minutes and when a node has not been seen for a hour allowing an up to date node view to be maintained.
+
 To achieve this we will use [Choria Data Adapters](https://choria.io/docs/adapters/) to place data into Choria Streams and the replicator to move it to a central JetStream Cluster.
 
 This is typically something you would do along with a [Large Scale Choria Deployment](https://choria.io/docs/concepts/large_scale/) spanning many locations and potentially millions of nodes.
