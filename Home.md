@@ -8,6 +8,7 @@ Use it to copy a NATS JetStream Stream cross clusters with optional sampling and
  * [Copying all messages](Copying-all-Messages)
  * [Sampling Messages](Sampling-Messages)
  * [Sampling Advisories](Sampling-Advisories)
+ * [Using with Choria Node Registration](Choria-Registration)
 
 ## Other Information
 
