@@ -31,7 +31,7 @@ This stores our data in `/var/lib/choria` and sets up some basic streams.  If th
 We now need to create a stream that will hold our in-datacenter data, we keep 5 most recent data items for any node and store any nodes data for no longer than a day.
 
 ```
-$ choria broker s add CHORIA_REGISTRATION
+$ choria broker stream add CHORIA_REGISTRATION
 ? Subjects to consume choria.stream.input.registration.>
 ? Storage backend file
 ? Retention Policy Limits
@@ -120,7 +120,7 @@ We should set up a Target in another NATS Cluster. The process is similar to the
 We'll capture advisories and replicate those as well.  Add streams as below:
 
 ```
-$ nats s add CHORIA_REGISTRATION_ADVISORIES
+$ choria broker stream add CHORIA_REGISTRATION_ADVISORIES
 ? Subjects to consume choria.stream.input.registration_advisories
 ? Storage backend file
 ? Retention Policy Limits
