@@ -22,6 +22,7 @@ monitor_port: 9100
 loglevel: info
 state_store: /var/lib/stream-replicator
 logfile: /var/log/stream-replicator.log
+streams: [] # see other wiki pages
 ```
 
 This is fairly self explanatory except for the `name` property: typically one would deploy a tree-like structure of many Streams replicated into one, perhaps many data centers all having node events.
