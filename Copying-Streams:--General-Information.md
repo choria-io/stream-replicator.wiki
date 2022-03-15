@@ -60,3 +60,5 @@ streams:
 Here we have a Replicator-wide default referncing `ca.pem`, `cert.pem` and `key.pem`.  All Sources will use this, all Targets without `target_tls` will use this.  But those targets with specific ones will use those.
 
 This is based on the assumption that one might copy many data from 1 single JetStream server to many locations.  This model allows one to state the source TLS once only for all streams.
+
+Source specific TLS can be set with `source_tls`.  At a Stream level one can also set `tls` to have the same TLS settings used for Source and Target.
