@@ -3,4 +3,4 @@ We have extensive Prometheus Metrics about the operation of the system allowing 
 We have a [published Grafana dashboard](https://grafana.com/grafana/dashboards/15928) that you can install in your site, a screenshot of the dashboard is below.
 
 
-![Deployment](https://raw.githubusercontent.com/choria-io/stream-replicator/main/images/dashboard.png)
+![Dashboard 15928](https://raw.githubusercontent.com/choria-io/stream-replicator/main/images/dashboard.png)
