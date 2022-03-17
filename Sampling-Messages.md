@@ -4,6 +4,8 @@ It's often a case that data in a specific location is produced frequently for ma
 
 Stream Replicator supports sampling data from the Source and only sending a subset of data to the Target which can greatly improve the efficiency wrt network use and resources in the central archive.
 
+We show JSON payload based sampling below, however, since version `0.0.6` we can also sample on Header values and Subjects or parts of Subjects.
+
 Given data like this sent from every node in the fleet at a 5 minute interval:
 
 ```json
