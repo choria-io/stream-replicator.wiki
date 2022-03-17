@@ -62,6 +62,8 @@ This configures the Replicator as described above:
 |Setting|Description|
 |-------|-----------|
 |`inspect_field`|A JSON key to extract from the payload and key inspection off that. Data without this key will always be copied|
+|`inspect_header`|Inspects the value of a Header in the NATS message. Since version `0.0.6`|
+|`inspect_subject_token`|Inspects based on a specific token in the subject or the full subject when set to -1. Since version `0.0.6`|
 |`inspect_duration`|The sample frequency and also the longest time we will keep awareness of this node, data will be copied hourly|
 |`warn_duration`|Warn using an advisory when a node was not seen for 12 minutes|
 |`size_trigger`|Should the payload grow or shrink by this many bytes trigger an immediate copy|
