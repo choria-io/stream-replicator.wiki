@@ -30,6 +30,8 @@ We optionally want to raise advisories when:
 
 Together this allows the central archive to have fresh data for any new node or node that started gathering metadata after being new and a near real time view of availability of any specific node with enough information to maintain it's local cache of data.
 
+You can combine this feature with [age limits](Copying-all-Messages#skipping-old-messages).
+
 ## Configuration
 
 We will start with the configuration from [Copying all messages](Copying-all-Messages) and we suggest you read that section first.
