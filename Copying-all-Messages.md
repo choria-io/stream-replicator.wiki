@@ -48,3 +48,11 @@ We support the following settings to influence starting point:
 |`start_time`|A specific start time to start at in the Source stream, has to be RFC3339 format|`2006-01-02T15:04:05Z07:00`|
 |`start_delta`|Calculates a relative start time using this delta, supports `h`, `d`, `w`, `M` and `Y` units|`1w`|
 |`start_at_end`|Sends the next message that arrives as the first one|`true`|
+
+### Skipping old messages
+
+**NOTE:** This is available since version 0.0.6
+
+While setting the initial starting location can let you avoid old data at initial start, later if the replicator is down for a while you might find you are traversing ancient data while catching up.
+
+To avoid replicating old data you can set a Maximum Age using the `max_age: 1h` property, to always in all circumstances skip old messages from the source stream.
