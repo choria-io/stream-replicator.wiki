@@ -36,6 +36,8 @@ streams:
 
 We also show the optional `target_subject_prefix` setting. This will prepend the prefix to the subjects in the source stream.  So if the source was `NODE_DATA.host.example.net` then the subjects in the target would be `FLEET_NODES.NODE_DATA.host.example.net`.
 
+There is also a `target_subject_remove` setting that can remove a string from the target subject, this is done after any prefixes are applied. This is used to avoid subjects like `registration.choria.stream.registration.f.q.d.n` in your target, you can set it to remove `choria.streams.registration` and the new end subject will be `registration.f.q.d.n`.
+
 ### Setting initial starting location
 
 One might want to avoid copying the entire stream from Source to Target, especially when first setting up replication between existing locations.
